@@ -1,0 +1,23 @@
+Drill report for pico-ext-debugprobe.kicad_pcb
+Created on 2026-04-08T22:11:50
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'pico-ext-debugprobe-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (116 holes))
+    T2  1.000mm  0.0394"  (6 holes))
+
+    Total plated holes count 122
+
+
+Drill file 'pico-ext-debugprobe-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0
