@@ -1,0 +1,7 @@
+# KiCad local settings
+*.kicad_prl
+
+# Backup / autosave
+*.bak
+*.autosave
+*-cache.lib
